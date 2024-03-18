@@ -1,1 +1,1 @@
-Welcome to the MincraMagics wiki!
+[レシピ](./recipe)
