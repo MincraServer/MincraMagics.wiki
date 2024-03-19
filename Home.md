@@ -1,7 +1,9 @@
-# For Players
-魔法のレシピなど: [マテリアル一覧](./マテリアル一覧)
+## For Players
+* [[マテリアル一覧]]
 
-# For Developers
+## For Developers
+* [[新規マテリアルの実装]]
+* [[導入プラグイン一覧]]  
 
 
 <details>
